@@ -6,7 +6,7 @@ A machine learning project that predicts the optimal recommended price for a pro
 
 ## 🔍 Problem Statement
 
-Pricing decisions in enterprise and retail businesses are complex — influenced by cost structures, competitor positioning, demand signals, and discount strategies. This project builds a data-driven pricing recommendation engine using ML models to suggest optimal prices.
+Pricing decisions in enterprise and retail businesses are complex influenced by cost structures, competitor positioning, demand signals, and discount strategies. This project builds a data-driven pricing recommendation engine using ML models to suggest optimal prices.
 
 ---
 
@@ -21,14 +21,14 @@ Pricing decisions in enterprise and retail businesses are complex — influenced
 | `volume_sold` | Number of units sold |
 | `category` | Product category (Electronics, FMCG, Apparel, Pharma) |
 
-**Target Variable:** `recommended_price` — the optimal price to maximize revenue
+**Target Variable:** `recommended_price` the optimal price to maximize revenue
 
 ---
 
 ## 🤖 Models
 
-- **Linear Regression** — baseline model for interpretability
-- **Random Forest Regressor** — ensemble model for improved accuracy
+- **Linear Regression** baseline model for interpretability
+- **Random Forest Regressor** ensemble model for improved accuracy
 
 ---
 
@@ -68,8 +68,8 @@ python main.py
 ## 📈 Output
 
 - Model evaluation metrics: MAE, RMSE, R²
-- `feature_importance.png` — which features drive pricing the most
-- `predictions.png` — Actual vs Predicted price plots for both models
+- `feature_importance.png` which features drive pricing the most
+- `predictions.png` Actual vs Predicted price plots for both models
 - Custom prediction for a sample product input
 
 ---
